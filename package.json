@@ -1,6 +1,6 @@
 {
   "name": "@sudobility/di_web",
-  "version": "0.1.295",
+  "version": "0.1.296",
   "description": "Web implementations of dependency injection services for Sudobility",
   "type": "module",
   "main": "dist/index.js",
@@ -42,7 +42,7 @@
   "author": "Sudobility Inc",
   "license": "BUSL-1.1",
   "peerDependencies": {
-    "@sudobility/components": "^5.3.80",
+    "@sudobility/components": "^5.3.81",
     "@sudobility/di": "^1.5.92",
     "@sudobility/types": "^1.11.3",
     "react": "^18.0.0 || ^19.0.0",
@@ -59,7 +59,7 @@
   },
   "devDependencies": {
     "@eslint/js": "~10.0.1",
-    "@sudobility/components": "^5.3.80",
+    "@sudobility/components": "^5.3.81",
     "@sudobility/di": "^1.5.92",
     "@sudobility/types": "^1.11.3",
     "@types/node": "~26.6.5",
